@@ -33,6 +33,9 @@ Frontend
 HTML5
 
 CSS3
+tailwand css
+
+Bootstrap 
 
 JavaScript
 
@@ -51,6 +54,7 @@ Database
 MySQL
 
 PostgreSQL (basic)
+Mongdb
 
 Tools & Others
 
